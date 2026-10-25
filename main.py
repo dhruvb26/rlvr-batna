@@ -9,7 +9,7 @@ load_dotenv(override=True)
 def cli():
     parser = argparse.ArgumentParser(
         description="BATNA-aware RL for negotiation",
-        usage="python main.py {train,eval} [options]",
+        usage="python main.py {train,eval,stats} [options]",
     )
     subparsers = parser.add_subparsers(dest="command")
 
@@ -19,17 +19,34 @@ def cli():
         "--config", type=str, default="configs/train.yaml", help="YAML config file"
     )
 
-    train_parser.add_argument("--seed", type=int, default=None, help="Override the training run seed")
-    train_parser.add_argument("--dry-run", action="store_true", help="Validate training config and data without API calls")
-    train_parser.add_argument("--run-steps", type=int, default=None,
-                              help="Run at most N additional steps this launch, then checkpoint and exit; retain the full YAML budget")
-    train_parser.add_argument("--resume-run", type=str, default=None,
-                              help="Resume the named local run with its optimizer state (directory name only)")
+    train_parser.add_argument(
+        "--seed", type=int, default=None, help="Override the training run seed"
+    )
+    train_parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="Validate training config and data without API calls",
+    )
+    train_parser.add_argument(
+        "--run-steps",
+        type=int,
+        default=None,
+        help="Run at most N additional steps this launch, then checkpoint and exit; retain the full YAML budget",
+    )
+    train_parser.add_argument(
+        "--resume-run",
+        type=str,
+        default=None,
+        help="Resume the named local run with its optimizer state (directory name only)",
+    )
 
     # Eval
     eval_parser = subparsers.add_parser("eval", help="Run negotiation evaluation")
     eval_parser.add_argument(
-        "--config", type=str, default="configs/eval.yaml", help="YAML or TOML config file"
+        "--config",
+        type=str,
+        default="configs/eval.yaml",
+        help="YAML or TOML config file",
     )
     eval_parser.add_argument(
         "--score-only",
@@ -46,6 +63,27 @@ def cli():
         help="Retry failed episodes in LOG_DIR and merge results back",
     )
 
+    stats_parser = subparsers.add_parser(
+        "stats", help="Paired statistical tests from saved evaluation logs (offline)"
+    )
+    stats_parser.add_argument(
+        "--config",
+        default="configs/stats.yaml",
+        help="Model patterns, source folders, seeds and comparisons",
+    )
+    stats_parser.add_argument(
+        "--log-dir",
+        default="logs/eval",
+        help="Root containing the saved evaluation logs",
+    )
+    stats_parser.add_argument(
+        "--output-dir",
+        default="logs/stats",
+        help="Directory for reusable JSON results (tables print to the terminal)",
+    )
+    stats_parser.add_argument("--permutations", type=int, default=20000)
+    stats_parser.add_argument("--bootstrap-reps", type=int, default=4000)
+
     args = parser.parse_args()
 
     if args.command is None:
@@ -57,13 +95,32 @@ def cli():
         from src.wandb_tracking import reuse_wandb_run
 
         with reuse_wandb_run():
-            main(args.config, seed=args.seed, dry_run=args.dry_run,
-                 run_steps=args.run_steps, resume_run=args.resume_run)
+            main(
+                args.config,
+                seed=args.seed,
+                dry_run=args.dry_run,
+                run_steps=args.run_steps,
+                resume_run=args.resume_run,
+            )
 
     elif args.command == "eval":
         from src.eval.harness import main
 
         main(args.config, args.score_only, args.retry)
+
+    elif args.command == "stats":
+        from src.stats import run_statistics
+
+        try:
+            run_statistics(
+                log_dir=args.log_dir,
+                config_path=args.config,
+                output_dir=args.output_dir,
+                permutations=args.permutations,
+                bootstrap_reps=args.bootstrap_reps,
+            )
+        except (ValueError, OSError) as exc:
+            stats_parser.error(str(exc))
 
 
 if __name__ == "__main__":

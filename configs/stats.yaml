@@ -1,0 +1,223 @@
+# Run: .venv/bin/python main.py stats --config configs/stats.yaml
+# Input root: --log-dir (default logs/eval). JSON output: --output-dir
+# (default logs/stats). This config selects saved logs; it launches no models.
+#
+# Safety check: 45 comparisons x 2 opponents x 3 metrics = 270 tests.
+# Metrics: utility, deal rate, conditional BR. Update/remove this count when
+# changing comparisons. All tests in this invocation share one Holm family.
+expected_test_count: 270
+
+# List of folders/globs relative to --log-dir, searched recursively.
+# Select canonical runs; duplicate model/seed/dataset/opponent cells fail.
+# Omit sources to scan the entire input root.
+sources:
+- base-qwen36-gpt54-openai/run_20261004_202248_117114
+- multi-only-threshold-seed42-step40-step80-three-opponents/run_20261023_004237_016489
+- multi-only-threshold-seed43-remaining-step40-step80-three-opponents/run_20261023_035206_241767
+- multi-only-threshold-seed44-remaining-step40-step80-three-opponents/run_20261023_035206_807151
+- multi-only-threshold-seeds43-44-step40-step80-three-opponents/run_20261023_033238_383309
+- off-the-shelf-original-models-vs-gpt54/run_20261023_224750_496172
+- off-the-shelf-original-models-vs-qwen36/run_20261023_200911_811669
+- opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506
+- seed42-main-rewards-vs-gpt54-v3/run_20261024_014315_573311
+- selective-seed43-gpt54-openai/run_20260930_003431_868766
+- selective-seed44-gpt54-openai/run_20260930_205036_113426
+- selective-tau0.2-qwen36-tinker-all-seeds/run_20261005_073926_761977
+- selective-tau0.2-seed42-gpt54-openai/run_20261005_065134_283879
+- selective-tau0.2-seed43-gpt54-openai/run_20261005_070041_580567
+- selective-tau0.2-seed44-gpt54-openai/run_20261005_071014_103487
+- selective-tau0.6-qwen36-tinker-all-seeds/run_20261003_233839_379642
+- selective-tau0.6-seed42-gpt54-openai/run_20261002_200225_653032
+- selective-tau0.6-seed43-gpt54-openai/run_20261002_201301_576021
+- selective-tau0.6-seed44-gpt54-openai/run_20261002_221948_594097
+- surplus-seed43-gpt54-openai/run_20260930_003426_461259
+- surplus-seed44-gpt54-openai/run_20260930_205033_077559
+- uniform-seed43-gpt54-openai/run_20260930_003436_695868
+- uniform-seed44-gpt54-openai/run_20260930_205039_805273
+
+# Training repetitions to pair; trained learners need every selected seed.
+# Fixed single-evaluation models below use their own explicit identifier.
+seeds:
+- 42
+- 43
+- 44
+
+# Dataset names from metrics.json; each comparison needs matching panels.
+datasets:
+- amazon
+- casino
+- craigslist
+- dnd
+- ji
+
+# Map: model alias -> learner-label regex OR a pattern/seed/settings map.
+# Aliases are used by comparisons. Regexes must match the COMPLETE learner
+# label in metrics.json; (?P<seed>\d+) extracts a seed and \. matches a dot.
+models:
+  Surplus: qwen3\.6-35b-a3b-surplus-temp1-seed(?P<seed>\d+)-step80
+  Selective .4: qwen3\.6-35b-a3b-selective-tau0\.4-temp1-seed(?P<seed>\d+)-step80
+  Uniform .4: qwen3\.6-35b-a3b-uniform-tau0\.4-temp1-seed(?P<seed>\d+)-step80
+  Selective .6: qwen3\.6-35b-a3b-selective-tau0\.6-temp1-seed(?P<seed>\d+)-step80
+  Selective .2: qwen3\.6-35b-a3b-selective-tau0\.2-temp1-seed(?P<seed>\d+)-step80
+
+  # Map form for one saved off-the-shelf evaluation. seed: 0 is an identifier,
+  # not a training repetition. fixed_reference prevents counting this as
+  # several independent runs; exact training-seed p-values are null.
+  Qwen3-30B:
+    pattern: qwen3\-30b\-a3b\-instruct\-2507
+    seed: 0
+    fixed_reference: true
+  Qwen3-235B:
+    pattern: qwen3\-235b\-a22b\-2507
+    seed: 0
+    fixed_reference: true
+  Qwen3-235B-T:
+    pattern: qwen3\-235b\-a22b\-thinking\-2507
+    seed: 0
+    fixed_reference: true
+
+  # Untrained native Qwen baseline; already one of the off-the-shelf models.
+  Qwen3.6-35B:
+    pattern: qwen3\.6\-35b\-a3b\-untrained\-nonthinking
+    seed: 0
+    fixed_reference: true
+  GPT-5.4:
+    pattern: gpt\-5\.4\-off\-the\-shelf\-openai
+    seed: 0
+    fixed_reference: true
+  GPT-5.4-mini:
+    pattern: gpt\-5\.4\-mini\-off\-the\-shelf\-openai
+    seed: 0
+    fixed_reference: true
+  DeepSeek-V3.1:
+    pattern: deepseek\-chat\-v3\.1
+    seed: 0
+    fixed_reference: true
+  Kimi-K2-T:
+    pattern: kimi\-k2\-thinking
+    seed: 0
+    fixed_reference: true
+  Llama-4-Maverick:
+    pattern: llama\-4\-maverick
+    seed: 0
+    fixed_reference: true
+  Multi-only Selective .4: qwen3\.6-35b-a3b-multi-only-selective-tau0\.4-seed(?P<seed>\d+)-step80
+
+# Map: saved opponent label -> display alias. Opponents are negotiation
+# partners; they are separate from the learner aliases under models.
+opponents:
+  gpt-5.4-openai: GPT-5.4
+  gpt-5.4-mini: GPT-5.4-mini
+  qwen3.6-35b-a3b-tinker-nonthinking: Qwen3.6 native
+
+# List of RNG settings and comparisons. These RNG seeds are unrelated to
+# training seeds. Multiple batches still share ONE Holm correction family.
+# Simpler configs may put comparisons at the top level and omit batches.
+batches:
+- permutation_seed: 20261024
+  bootstrap_seed: 20261025
+
+  # Each item names model aliases: effect = treatment minus reference.
+  # An item may add opponents: [alias, ...]. Define each pair only once.
+  # Models marked fixed_reference can be used on either side.
+  comparisons:
+  # 1. Every other learner vs untrained Qwen (14 pairs).
+  - reference: Qwen3.6-35B
+    treatment: Surplus
+  - reference: Qwen3.6-35B
+    treatment: Selective .4
+  - reference: Qwen3.6-35B
+    treatment: Uniform .4
+  - reference: Qwen3.6-35B
+    treatment: Selective .6
+  - reference: Qwen3.6-35B
+    treatment: Selective .2
+  - reference: Qwen3.6-35B
+    treatment: Qwen3-30B
+  - reference: Qwen3.6-35B
+    treatment: Qwen3-235B
+  - reference: Qwen3.6-35B
+    treatment: Qwen3-235B-T
+  - reference: Qwen3.6-35B
+    treatment: GPT-5.4
+  - reference: Qwen3.6-35B
+    treatment: GPT-5.4-mini
+  - reference: Qwen3.6-35B
+    treatment: DeepSeek-V3.1
+  - reference: Qwen3.6-35B
+    treatment: Kimi-K2-T
+  - reference: Qwen3.6-35B
+    treatment: Llama-4-Maverick
+  - reference: Qwen3.6-35B
+    treatment: Multi-only Selective .4
+  # 2. Three main rewards vs the other eight off-the-shelf models (24 pairs).
+  # Their untrained-Qwen comparisons are already above.
+  - reference: Qwen3-30B
+    treatment: Selective .4
+  - reference: Qwen3-235B
+    treatment: Selective .4
+  - reference: Qwen3-235B-T
+    treatment: Selective .4
+  - reference: GPT-5.4
+    treatment: Selective .4
+  - reference: GPT-5.4-mini
+    treatment: Selective .4
+  - reference: DeepSeek-V3.1
+    treatment: Selective .4
+  - reference: Kimi-K2-T
+    treatment: Selective .4
+  - reference: Llama-4-Maverick
+    treatment: Selective .4
+  - reference: Qwen3-30B
+    treatment: Surplus
+  - reference: Qwen3-235B
+    treatment: Surplus
+  - reference: Qwen3-235B-T
+    treatment: Surplus
+  - reference: GPT-5.4
+    treatment: Surplus
+  - reference: GPT-5.4-mini
+    treatment: Surplus
+  - reference: DeepSeek-V3.1
+    treatment: Surplus
+  - reference: Kimi-K2-T
+    treatment: Surplus
+  - reference: Llama-4-Maverick
+    treatment: Surplus
+  - reference: Qwen3-30B
+    treatment: Uniform .4
+  - reference: Qwen3-235B
+    treatment: Uniform .4
+  - reference: Qwen3-235B-T
+    treatment: Uniform .4
+  - reference: GPT-5.4
+    treatment: Uniform .4
+  - reference: GPT-5.4-mini
+    treatment: Uniform .4
+  - reference: DeepSeek-V3.1
+    treatment: Uniform .4
+  - reference: Kimi-K2-T
+    treatment: Uniform .4
+  - reference: Llama-4-Maverick
+    treatment: Uniform .4
+  # 3. Seven targeted comparisons among trained variants.
+  - reference: Surplus
+    treatment: Selective .4
+  - reference: Surplus
+    treatment: Uniform .4
+  - reference: Selective .4
+    treatment: Uniform .4
+  - reference: Selective .4
+    treatment: Selective .2
+  - reference: Selective .4
+    treatment: Selective .6
+  - reference: Selective .6
+    treatment: Selective .2
+  - reference: Selective .4
+    treatment: Multi-only Selective .4
+
+# Optional list of opponent DISPLAY aliases to include. Filters out other
+# opponents even when their logs are inside selected source folders.
+include_opponents:
+- GPT-5.4
+- Qwen3.6 native

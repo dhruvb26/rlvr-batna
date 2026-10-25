@@ -226,6 +226,38 @@ uv run --locked python -m src.eval.shared \
   --output-dir logs/eval/shared-comparison
 ```
 
+## Statistics from saved evaluation logs
+
+Run from the repository root:
+
+```sh
+.venv/bin/python main.py stats
+```
+
+Reads `logs/eval/` using `configs/stats.yaml`, prints the results, and saves
+`logs/stats/statistical_tests.json`.
+
+To use different logs, comparisons, or an output directory:
+
+```sh
+.venv/bin/python main.py stats \
+  --log-dir /path/to/logs/eval \
+  --config /path/to/stats.yaml \
+  --output-dir /path/to/results
+```
+
+Copy `configs/stats.yaml` and edit:
+
+- `sources`: run folders relative to `--log-dir`.
+- `models`: patterns matching the saved learner labels.
+- `seeds`, `datasets`, and `include_opponents`: evaluations to include.
+- `batches[].comparisons`: reference and treatment model aliases. Update or remove
+  `expected_test_count` when changing comparisons.
+
+Keep each run's `episodes.json`, `metrics.json`, and dataset `manifest.json`.
+Compared runs must use matching scenarios and compatible evaluation settings.
+Use `main.py stats --help` for resampling options.
+
 ## Response protocol and regulation
 
 Training and live evaluation share the `explicit-allocation-v3` protocol:
