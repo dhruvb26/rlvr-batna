@@ -258,6 +258,26 @@ Keep each run's `episodes.json`, `metrics.json`, and dataset `manifest.json`.
 Compared runs must use matching scenarios and compatible evaluation settings.
 Use `main.py stats --help` for resampling options.
 
+## Behavior and JI analysis from saved logs
+
+```sh
+.venv/bin/python main.py analysis
+```
+
+Reads `logs/eval/` using the same `configs/stats.yaml` panel as the statistics
+command, prints behavior and JI failure counts, and saves JSON results and
+replayed episode features in `logs/analysis/`.
+Use `--kind behavior` or `--kind ji` for one analysis, and `--output-dir PATH`
+to save elsewhere. No training or model calls are made.
+
+Copy the YAML to select different run folders, learner patterns, seeds or
+opponents; its comments explain each setting. Pass it with `--config PATH`
+and use `--log-dir PATH` for logs stored elsewhere. Keep `episodes.json`,
+`metrics.json` and the dataset `manifest.json` together. JI conflict groups are
+computed from the selected scenarios; failure counts describe behavior, not
+causes or statistical significance. Paired significance tests remain available
+through `main.py stats`.
+
 ## Response protocol and regulation
 
 Training and live evaluation share the `explicit-allocation-v3` protocol:

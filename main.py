@@ -9,7 +9,7 @@ load_dotenv(override=True)
 def cli():
     parser = argparse.ArgumentParser(
         description="BATNA-aware RL for negotiation",
-        usage="python main.py {train,eval,stats} [options]",
+        usage="python main.py {train,eval,stats,analysis} [options]",
     )
     subparsers = parser.add_subparsers(dest="command")
 
@@ -84,6 +84,20 @@ def cli():
     stats_parser.add_argument("--permutations", type=int, default=20000)
     stats_parser.add_argument("--bootstrap-reps", type=int, default=4000)
 
+    analysis_parser = subparsers.add_parser(
+        "analysis",
+        help="Replay saved conversations for behavior and JI diagnostics (offline)",
+    )
+    analysis_parser.add_argument("--config", default="configs/stats.yaml")
+    analysis_parser.add_argument("--log-dir", default="logs/eval")
+    analysis_parser.add_argument("--output-dir", default="logs/analysis")
+    analysis_parser.add_argument(
+        "--kind",
+        choices=("all", "behavior", "ji"),
+        default="all",
+        help="Behavior counts, JI failures/conflict, or both",
+    )
+
     args = parser.parse_args()
 
     if args.command is None:
@@ -121,6 +135,19 @@ def cli():
             )
         except (ValueError, OSError) as exc:
             stats_parser.error(str(exc))
+
+    elif args.command == "analysis":
+        from src.analysis import run_analysis
+
+        try:
+            run_analysis(
+                log_dir=args.log_dir,
+                config_path=args.config,
+                output_dir=args.output_dir,
+                kind=args.kind,
+            )
+        except (ValueError, OSError) as exc:
+            analysis_parser.error(str(exc))
 
 
 if __name__ == "__main__":

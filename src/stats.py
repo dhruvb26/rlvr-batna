@@ -91,14 +91,16 @@ def load_cell(path, meta):
     return actual, hashlib.sha256(raw).hexdigest()
 
 
-def discover(log_dir, config):
+def discover(log_dir, config, *, minimum_models=2):
     """Select named policies; reject duplicates rather than choosing a run by date."""
     root = Path(log_dir).resolve()
     if not root.is_dir():
         raise ValueError(f"Log directory does not exist: {root}")
     models = config.get("models", {})
-    if len(models) < 2:
-        raise ValueError("Configure at least two model aliases and learner patterns")
+    if len(models) < minimum_models:
+        raise ValueError(
+            f"Configure at least {minimum_models} model aliases and learner patterns"
+        )
     paths = set()
     for pattern in config.get("sources", ["."]):
         if pattern == ".":
