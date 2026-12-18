@@ -153,6 +153,10 @@ class NegotiateEnv(ABC):
         """If non-None, the learner is always assigned this agent_id."""
         return None
 
+    # Whether a learner can compute its own bargained ratio from its private
+    # values. Price tasks normalize by the hidden seller cost, so they cannot.
+    ratio_is_observable = True
+
     def opening_prompt(self, agent_id: str) -> str:
         """First user message for the agent who goes first."""
         return "Begin the negotiation."
@@ -426,6 +430,8 @@ def _parse_price(price_str: str) -> int:
 
 class _PriceEnv(NegotiateEnv):
     """Base for single-issue price negotiation (Amazon, Craigslist)."""
+
+    ratio_is_observable = False
 
     def parse_deal(self, action_text: str) -> dict | None:
         m = _PRICE_DEAL_RE.fullmatch(action_text.strip())

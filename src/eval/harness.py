@@ -91,7 +91,18 @@ def run_evaluation(cfg: dict) -> dict:
     economic_regulation = cfg.get("economic_regulation", True)
     if type(economic_regulation) is not bool:
         raise ValueError("economic_regulation must be a YAML boolean (true/false)")
+    acceptance_threshold = cfg.get("acceptance_threshold")
     dataset_specs = _resolve_datasets(cfg)
+    if acceptance_threshold is not None:
+        if type(acceptance_threshold) not in (int, float) or not 0 < acceptance_threshold <= 1:
+            raise ValueError("acceptance_threshold must be a number in (0, 1]")
+        priced = [s["name"] for s in dataset_specs if not get_env(s["name"]).ratio_is_observable]
+        if priced:
+            raise ValueError(f"acceptance_threshold is not observable on price tasks: {priced}")
+    # Added only when active, so unguarded comparison groups keep their digests.
+    guard_settings = (
+        {} if acceptance_threshold is None else {"acceptance_threshold": acceptance_threshold}
+    )
 
     ts = datetime.now(UTC).strftime("%Y%m%d_%H%M%S_%f")
     output_dir = (
@@ -219,6 +230,7 @@ def run_evaluation(cfg: dict) -> dict:
                         scenario_id=entry["scenario_id"],
                         repeat=entry["repeat"],
                         economic_regulation=economic_regulation,
+                        acceptance_threshold=acceptance_threshold,
                     )
 
                 with ThreadPoolExecutor(max_workers=max_concurrent) as executor:
@@ -275,6 +287,7 @@ def run_evaluation(cfg: dict) -> dict:
                         "max_turns": max_turns,
                         "temperature": temperature,
                         "top_p": top_p,
+                        **guard_settings,
                     }
                 ),
                 "evaluation_settings": {
@@ -282,6 +295,7 @@ def run_evaluation(cfg: dict) -> dict:
                     "temperature": temperature,
                     "top_p": top_p,
                     "economic_regulation": economic_regulation,
+                    **guard_settings,
                 },
                 "scheduled_episodes": len(schedule),
                 "failed_episodes": len(failed),
@@ -317,6 +331,8 @@ def _serialize_episodes(episodes: list[EpisodeResult]) -> list[dict]:
             "repeat": ep.repeat,
             "economic_regulation": ep.economic_regulation,
             "regulation_interventions": ep.regulation_interventions,
+            "acceptance_threshold": ep.acceptance_threshold,
+            "guard_blocks": ep.guard_blocks,
             "protocol_version": ep.protocol_version,
             "format_failures": ep.format_failures,
             "repeated_offer_events": ep.repeated_offer_events,
@@ -657,6 +673,7 @@ def retry_failed(log_dir: str, config_path: str = "configs/eval.yaml") -> None:
                     scenario_id=entry.get("scenario_id", ""),
                     repeat=entry.get("repeat", 0),
                     economic_regulation=original_regulation,
+                    acceptance_threshold=settings.get("acceptance_threshold"),
                 )
 
             with ThreadPoolExecutor(max_workers=max_concurrent) as executor:

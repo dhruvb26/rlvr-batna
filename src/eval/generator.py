@@ -23,6 +23,7 @@ if TYPE_CHECKING:
 
 OPENAI_BASE_URL = "https://api.openai.com/v1"
 OPENROUTER_BASE_URL = "https://openrouter.ai/api/v1"
+CREATEAI_BASE_URL = "https://api-main.aiml.asu.edu/v1"
 TINKER_BASE_URL = "https://tinker.thinkingmachines.dev/services/tinker-prod/oai/api/v1"
 
 _QUOTA_KEYWORDS = ("insufficient_quota", "billing", "exceeded your current quota")
@@ -116,6 +117,7 @@ class APIGenerator:
         self.reasoning: ReasoningEffort | None = reasoning
         self.thinking_token_budget = thinking_token_budget
         self._is_openrouter = is_openrouter
+        self._is_createai = CREATEAI_BASE_URL in base_url
         self._use_responses_api = reasoning is not None and is_openai
 
     def _rotate_key(self) -> bool:
@@ -198,6 +200,9 @@ class APIGenerator:
         )
         if not self._is_openrouter:
             extra: dict = {}
+            if self._is_createai:
+                # Plain model call: ignore project defaults and external tools.
+                extra.update(request_source="override_params", agentic=False)
             if not self.thinking:
                 extra["chat_template_kwargs"] = {"enable_thinking": False}
             if self.thinking_token_budget is not None:

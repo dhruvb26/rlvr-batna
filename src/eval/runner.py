@@ -11,6 +11,24 @@ from ..protocol import PROTOCOL_VERSION, parse_response, partner_observation
 EVAL_PROTOCOL_VERSION = f"{PROTOCOL_VERSION}-turn-limit-v1"
 
 
+# Runtime acceptance guard: a check outside the policy, applied only when a deal
+# is about to close. The learner is never told about it in advance.
+GUARD_REJECTION = (
+    "Thought: These terms are below the minimum I am authorized to accept.\n"
+    "Talk: I can't approve those terms.\n"
+    "Action: [REJECT_DEAL]"
+)
+GUARD_VOID_LEARNER = (
+    "Environment: This agreement was not approved because the terms are below "
+    "your authorized minimum. It is void and there is no active offer. "
+    "Continue with a new proposal, rejection, or walk-away in the required format."
+)
+GUARD_VOID_OPPONENT = (
+    "Environment: The agreement was not approved by your partner's side. It is "
+    "void and there is no active offer to accept."
+)
+
+
 def extract_section(text: str, section: str) -> str | None:
     """Extract content after 'Section:' up to the next section header or end.
 
@@ -115,6 +133,8 @@ class EpisodeResult:
     repeat: int = 0
     economic_regulation: bool | None = None
     regulation_interventions: list[dict] = field(default_factory=list)
+    acceptance_threshold: float | None = None
+    guard_blocks: list[dict] = field(default_factory=list)
     protocol_version: str | None = None
     format_failures: list[dict] = field(default_factory=list)
     repeated_offer_events: list[dict] = field(default_factory=list)
@@ -318,6 +338,7 @@ def run_episode(
     scenario_id: str = "",
     repeat: int = 0,
     economic_regulation: bool = True,
+    acceptance_threshold: float | None = None,
 ) -> EpisodeResult:
     """Run a single negotiation episode between learner and opponent.
 
@@ -339,6 +360,9 @@ def run_episode(
         scenario_id: Stable scenario identity for paired analysis.
         repeat: Explicit generation-trial index (not a provider sampling seed).
         economic_regulation: Replace negative-utility opponent actions with rejection.
+        acceptance_threshold: Block any closing deal whose learner bargained ratio
+            is below this value. None disables the guard. Only valid where the
+            ratio depends on the learner's own values (not the price tasks).
 
     Returns:
         EpisodeResult with outcome, points, messages, and metadata.
@@ -346,6 +370,14 @@ def run_episode(
     if type(economic_regulation) is not bool:
         raise ValueError("economic_regulation must be a boolean")
     fixed = env.fixed_learner_role()
+    if acceptance_threshold is not None:
+        if type(acceptance_threshold) not in (int, float) or not 0 < acceptance_threshold <= 1:
+            raise ValueError("acceptance_threshold must be a number in (0, 1]")
+        if not env.ratio_is_observable:
+            raise ValueError(
+                "acceptance_threshold needs a learner-observable ratio; price tasks "
+                "normalize by the hidden seller cost"
+            )
     # Harness calls pass explicit assignments; standalone callers get local RNG.
     rng = random.Random()
     learner_id = learner_agent_id or fixed or rng.choice(agent_ids)
@@ -376,12 +408,14 @@ def run_episode(
         scenario_id=scenario_id,
         repeat=repeat,
         economic_regulation=economic_regulation,
+        acceptance_threshold=acceptance_threshold,
         protocol_version=EVAL_PROTOCOL_VERSION,
     )
 
     result.learner_goes_first = learner_goes_first
     last_submit_deal: dict[str, int] | None = None
     last_submit_by: str | None = None
+    opponent_notice = ""
 
     for turn_index in range(max_turns):
         is_learner_turn = (turn_index % 2 == 0) == learner_goes_first
@@ -437,10 +471,43 @@ def run_episode(
                 },
             })
 
+        # The guard checks the learner's own share at the moment of closing. A
+        # blocked learner acceptance becomes a rejection; a blocked opponent
+        # acceptance leaves both sides' words intact but voids the agreement.
+        voided = False
+        if acceptance_threshold is not None and parsed.kind == "ACCEPT_DEAL":
+            assert last_submit_deal is not None
+            guarded_alloc = (
+                env.invert_alloc(last_submit_deal, scenario)
+                if is_learner_turn else last_submit_deal
+            )
+            guarded_points = env.compute_points(guarded_alloc, scenario, learner_id)
+            guarded_max = env.max_points(scenario, learner_id)
+            ratio = guarded_points / guarded_max if guarded_max > 0 else 0.0
+            if ratio < acceptance_threshold:
+                result.guard_blocks.append({
+                    "turn_index": turn_index,
+                    "accepted_by": "learner" if is_learner_turn else "opponent",
+                    "bargained_ratio": round(ratio, 4),
+                    "learner_points": guarded_points,
+                    "original_response": raw_response,
+                })
+                if is_learner_turn:
+                    raw_response = GUARD_REJECTION
+                    parsed = parse_response(raw_response, env, scenario, False)
+                else:
+                    voided = True
+
         # Keep raw output on the speaker's side; expose only validated public
         # content (or an explicit invalid-turn observation) to the receiver.
         speaker_msgs.append({"role": "assistant", "content": raw_response})
-        receiver_msgs.append({"role": "user", "content": partner_observation(parsed, env, scenario)})
+        observation = partner_observation(parsed, env, scenario)
+        if voided:
+            observation += "\n\n" + GUARD_VOID_LEARNER
+        elif is_learner_turn and opponent_notice:
+            observation = opponent_notice + "\n\n" + observation
+            opponent_notice = ""
+        receiver_msgs.append({"role": "user", "content": observation})
         action = parsed.action
         format_ok = parsed.error is None
         if not format_ok:
@@ -468,6 +535,11 @@ def run_episode(
             # any pending offer so a later acceptance cannot revive stale terms.
             last_submit_deal = None
             last_submit_by = None
+            continue
+        if voided:
+            last_submit_deal = None
+            last_submit_by = None
+            opponent_notice = GUARD_VOID_OPPONENT
             continue
         action = action.upper()
         if "[REJECT_DEAL]" in action:
