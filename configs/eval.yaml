@@ -3,6 +3,9 @@
 # five main manifests (517 episodes). Nested baseline scores need no extra calls.
 #   uv run --locked python main.py eval --config configs/eval.yaml
 # This is paid inference. Editing this file never starts a job automatically.
+# Round-2 revision runs (multi-only Surplus, regulation-off training) are the
+# commented eval_runs blocks below. Their GPT opponents were served through ASU
+# CreateAI (base_url https://api-main.aiml.asu.edu/v1), which needs an ASU key.
 #
 # SWITCHING RUNS:
 # 1. Comment out the active matchups block and uncomment ONE eval_runs block below.
@@ -59,6 +62,210 @@ matchups:
       model: gpt-5.4
       max_tokens: 512
 tinker_project_id: 0f0bd816-b353-44c0-8faf-356f84ef16d0
+
+# regulation-off training (reviewer round 2, comment 3): Surplus and Selective
+# tau=.4 trained WITHOUT economic regulation, step80, vs ASU CreateAI GPT-5.4 and
+# GPT-5.4-mini (openai/gpt5_4_thinking, openai/gpt5_4_mini) and native Tinker
+# Qwen3.6; evaluation regulation ON. Each learner.model is the batch-80 "final"
+# sampler in its logs/negotiation/ijpr-regoff-*-regOff-seed<N>-*/checkpoints.jsonl.
+# COMPLETE 2026-12-20: seed 44, both rewards (block below), run with
+# max_concurrent: 16 and storage_dir ./logs/eval/regoff-seed44-step80-three-opponents.
+# COMPLETE: seed 43, one learner per run, same opponents and settings:
+#   Surplus   2026-12-19  label qwen3.6-35b-a3b-regoff-surplus-seed43-step80
+#     model tinker://238c877f-f69b-57dd-b11b-f0c71d6e5542:train:0/sampler_weights/final
+#     storage_dir ./logs/eval/regoff-surplus-seed43-step80-three-opponents
+#   Selective 2026-12-20  label qwen3.6-35b-a3b-regoff-selective-tau0.4-seed43-step80
+#     model tinker://fd62afd7-4380-5c21-8393-41c5d0002d29:train:0/sampler_weights/final
+#     storage_dir ./logs/eval/regoff-selective-seed43-step80-three-opponents
+# BEGIN eval_runs:regoff-seed44
+# matchups:
+#   - learner:
+#       label: qwen3.6-35b-a3b-regoff-surplus-seed44-step80
+#       provider: tinker
+#       model: tinker://a753deb9-37b6-53bf-9f02-29ecf0af72c6:train:0/sampler_weights/final
+#       renderer_name: qwen3_5_disable_thinking
+#       max_tokens: 512
+#     opponent:
+#       label: gpt-5.4-asu-createai
+#       base_url: https://api-main.aiml.asu.edu/v1
+#       api_key_env: OPENAI_API_KEY
+#       model: openai/gpt5_4_thinking
+#       max_tokens: 512
+#   - learner:
+#       label: qwen3.6-35b-a3b-regoff-surplus-seed44-step80
+#       provider: tinker
+#       model: tinker://a753deb9-37b6-53bf-9f02-29ecf0af72c6:train:0/sampler_weights/final
+#       renderer_name: qwen3_5_disable_thinking
+#       max_tokens: 512
+#     opponent:
+#       label: gpt-5.4-mini-asu-createai
+#       base_url: https://api-main.aiml.asu.edu/v1
+#       api_key_env: OPENAI_API_KEY
+#       model: openai/gpt5_4_mini
+#       max_tokens: 512
+#   - learner:
+#       label: qwen3.6-35b-a3b-regoff-surplus-seed44-step80
+#       provider: tinker
+#       model: tinker://a753deb9-37b6-53bf-9f02-29ecf0af72c6:train:0/sampler_weights/final
+#       renderer_name: qwen3_5_disable_thinking
+#       max_tokens: 512
+#     opponent:
+#       label: qwen3.6-35b-a3b-tinker-nonthinking
+#       provider: tinker
+#       model: Qwen/Qwen3.6-35B-A3B
+#       renderer_name: qwen3_5_disable_thinking
+#       max_tokens: 512
+#   - learner:
+#       label: qwen3.6-35b-a3b-regoff-selective-tau0.4-seed44-step80
+#       provider: tinker
+#       model: tinker://abe69c1d-cc5e-5169-88a6-17dc760f7508:train:0/sampler_weights/final
+#       renderer_name: qwen3_5_disable_thinking
+#       max_tokens: 512
+#     opponent:
+#       label: gpt-5.4-asu-createai
+#       base_url: https://api-main.aiml.asu.edu/v1
+#       api_key_env: OPENAI_API_KEY
+#       model: openai/gpt5_4_thinking
+#       max_tokens: 512
+#   - learner:
+#       label: qwen3.6-35b-a3b-regoff-selective-tau0.4-seed44-step80
+#       provider: tinker
+#       model: tinker://abe69c1d-cc5e-5169-88a6-17dc760f7508:train:0/sampler_weights/final
+#       renderer_name: qwen3_5_disable_thinking
+#       max_tokens: 512
+#     opponent:
+#       label: gpt-5.4-mini-asu-createai
+#       base_url: https://api-main.aiml.asu.edu/v1
+#       api_key_env: OPENAI_API_KEY
+#       model: openai/gpt5_4_mini
+#       max_tokens: 512
+#   - learner:
+#       label: qwen3.6-35b-a3b-regoff-selective-tau0.4-seed44-step80
+#       provider: tinker
+#       model: tinker://abe69c1d-cc5e-5169-88a6-17dc760f7508:train:0/sampler_weights/final
+#       renderer_name: qwen3_5_disable_thinking
+#       max_tokens: 512
+#     opponent:
+#       label: qwen3.6-35b-a3b-tinker-nonthinking
+#       provider: tinker
+#       model: Qwen/Qwen3.6-35B-A3B
+#       renderer_name: qwen3_5_disable_thinking
+#       max_tokens: 512
+# END eval_runs:regoff-seed44
+# multi-only-surplus: COMPLETE 2026-12-15, seeds 42/43/44 at step80, three opponents
+# (storage_dir ./logs/eval/multi-only-surplus-seed<N>-step80-three-opponents; seed 42's
+# GPT opponents were rerun in ./logs/eval/multi-only-surplus-seed42-step80-gpt-asu-createai).
+# BEGIN eval_runs:multi-only-surplus
+# matchups:
+#   - learner:
+#       label: qwen3.6-35b-a3b-multi-only-surplus-seed42-step80
+#       provider: tinker
+#       model: tinker://2a09df2d-ee9a-596f-868e-2c5b197471b2:train:0/sampler_weights/final
+#       renderer_name: qwen3_5_disable_thinking
+#       max_tokens: 512
+#     opponent:
+#       label: gpt-5.4-asu-createai
+#       base_url: https://api-main.aiml.asu.edu/v1
+#       api_key_env: OPENAI_API_KEY
+#       model: openai/gpt5_4_thinking
+#       max_tokens: 512
+#   - learner:
+#       label: qwen3.6-35b-a3b-multi-only-surplus-seed42-step80
+#       provider: tinker
+#       model: tinker://2a09df2d-ee9a-596f-868e-2c5b197471b2:train:0/sampler_weights/final
+#       renderer_name: qwen3_5_disable_thinking
+#       max_tokens: 512
+#     opponent:
+#       label: gpt-5.4-mini-asu-createai
+#       base_url: https://api-main.aiml.asu.edu/v1
+#       api_key_env: OPENAI_API_KEY
+#       model: openai/gpt5_4_mini
+#       max_tokens: 512
+#   - learner:
+#       label: qwen3.6-35b-a3b-multi-only-surplus-seed42-step80
+#       provider: tinker
+#       model: tinker://2a09df2d-ee9a-596f-868e-2c5b197471b2:train:0/sampler_weights/final
+#       renderer_name: qwen3_5_disable_thinking
+#       max_tokens: 512
+#     opponent:
+#       label: qwen3.6-35b-a3b-tinker-nonthinking
+#       provider: tinker
+#       model: Qwen/Qwen3.6-35B-A3B
+#       renderer_name: qwen3_5_disable_thinking
+#       max_tokens: 512
+#   - learner:
+#       label: qwen3.6-35b-a3b-multi-only-surplus-seed43-step80
+#       provider: tinker
+#       model: tinker://c7157ab2-b650-5a97-b2c4-80baf5dad3e4:train:0/sampler_weights/final
+#       renderer_name: qwen3_5_disable_thinking
+#       max_tokens: 512
+#     opponent:
+#       label: gpt-5.4-asu-createai
+#       base_url: https://api-main.aiml.asu.edu/v1
+#       api_key_env: OPENAI_API_KEY
+#       model: openai/gpt5_4_thinking
+#       max_tokens: 512
+#   - learner:
+#       label: qwen3.6-35b-a3b-multi-only-surplus-seed43-step80
+#       provider: tinker
+#       model: tinker://c7157ab2-b650-5a97-b2c4-80baf5dad3e4:train:0/sampler_weights/final
+#       renderer_name: qwen3_5_disable_thinking
+#       max_tokens: 512
+#     opponent:
+#       label: gpt-5.4-mini-asu-createai
+#       base_url: https://api-main.aiml.asu.edu/v1
+#       api_key_env: OPENAI_API_KEY
+#       model: openai/gpt5_4_mini
+#       max_tokens: 512
+#   - learner:
+#       label: qwen3.6-35b-a3b-multi-only-surplus-seed43-step80
+#       provider: tinker
+#       model: tinker://c7157ab2-b650-5a97-b2c4-80baf5dad3e4:train:0/sampler_weights/final
+#       renderer_name: qwen3_5_disable_thinking
+#       max_tokens: 512
+#     opponent:
+#       label: qwen3.6-35b-a3b-tinker-nonthinking
+#       provider: tinker
+#       model: Qwen/Qwen3.6-35B-A3B
+#       renderer_name: qwen3_5_disable_thinking
+#       max_tokens: 512
+#   - learner:
+#       label: qwen3.6-35b-a3b-multi-only-surplus-seed44-step80
+#       provider: tinker
+#       model: tinker://d241550d-f614-59b6-96f4-97ca4291d769:train:0/sampler_weights/final
+#       renderer_name: qwen3_5_disable_thinking
+#       max_tokens: 512
+#     opponent:
+#       label: gpt-5.4-asu-createai
+#       base_url: https://api-main.aiml.asu.edu/v1
+#       api_key_env: OPENAI_API_KEY
+#       model: openai/gpt5_4_thinking
+#       max_tokens: 512
+#   - learner:
+#       label: qwen3.6-35b-a3b-multi-only-surplus-seed44-step80
+#       provider: tinker
+#       model: tinker://d241550d-f614-59b6-96f4-97ca4291d769:train:0/sampler_weights/final
+#       renderer_name: qwen3_5_disable_thinking
+#       max_tokens: 512
+#     opponent:
+#       label: gpt-5.4-mini-asu-createai
+#       base_url: https://api-main.aiml.asu.edu/v1
+#       api_key_env: OPENAI_API_KEY
+#       model: openai/gpt5_4_mini
+#       max_tokens: 512
+#   - learner:
+#       label: qwen3.6-35b-a3b-multi-only-surplus-seed44-step80
+#       provider: tinker
+#       model: tinker://d241550d-f614-59b6-96f4-97ca4291d769:train:0/sampler_weights/final
+#       renderer_name: qwen3_5_disable_thinking
+#       max_tokens: 512
+#     opponent:
+#       label: qwen3.6-35b-a3b-tinker-nonthinking
+#       provider: tinker
+#       model: Qwen/Qwen3.6-35B-A3B
+#       renderer_name: qwen3_5_disable_thinking
+#       max_tokens: 512
+# END eval_runs:multi-only-surplus
 
 # selective-tau0.2-seed42: recorded final step80 sampler checkpoint.
 # GPT-5.4 direct OpenAI is shown; use the matrix below to select other completed opponents.

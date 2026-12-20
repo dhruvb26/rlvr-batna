@@ -131,16 +131,17 @@ wandb_project: rlvr-batna-maj-revision
 # The degraded Surplus reference used learner temperature .7 (seed147).
 # The adopted fresh confirmation changes that temperature to 1.0 at LR 3e-5.
 # Optimizer-preserving diagnostic forks from batch10 changed ONLY temperature to
-# 1.0, or ONLY learning rate to 1e-5, and stopped at batch40. Those forks require
-# scripts/fork_training.py and their saved parent/checkpoint metadata; setting
-# load_checkpoint_path or editing this fresh-run YAML is not an equivalent resume.
+# 1.0, or ONLY learning rate to 1e-5, and stopped at batch40. Those forks used
+# a separate fork tool (not part of this release) that restored optimizer state;
+# setting load_checkpoint_path or editing this fresh-run YAML is not equivalent.
 # Do not mix diagnostic/smoke runs into the three-seed paper averages.
 
-# PLANNED, NOT RUN: multi-item-only transfer ablation, CaSiNo/DnD at equal weights.
-# Two epochs supply the 80-update budget; one epoch supplies only 43 updates.
-# Seeds 42/43/44; save step40 and step80, then bind their own sampler paths.
-# No trained multi-only checkpoint is claimed by this file.
-# BEGIN train:planned-multi-only
+# MULTI-ONLY ABLATIONS (CaSiNo/DnD at equal weights). Two epochs supply the
+# 80-update budget; one epoch supplies only 43 updates. Apply this base, then one
+# reward block. Completed with seeds 42/43/44 each, step80 reported:
+# Selective tau=.4 (2026-10-22) and the matching Surplus control (2026-12-15).
+# BEGIN train:multi-only-base
+# run_label: ijpr-multi-ablation
 # datasets:
 #   - name: casino
 #     data_path: data/casino/ca.train.csv
@@ -149,7 +150,24 @@ wandb_project: rlvr-batna-maj-revision
 #     data_path: data/dnd/dnd.train.csv
 #     weight: 0.5
 # num_epochs: 2
+# END train:multi-only-base
+# BEGIN train:multi-only-selective-0.4
 # threshold_scope: selective
 # batna_threshold: 0.4
-# run_label: ijpr-multi-ablation
-# END train:planned-multi-only
+# END train:multi-only-selective-0.4
+# BEGIN train:multi-only-surplus
+# threshold_scope: selective
+# batna_threshold: 0.0
+# END train:multi-only-surplus
+
+# REGULATION-OFF ABLATION (reviewer round 2, comment 3): the active joint datasets
+# with economic regulation off during training. Same settings as the regulated
+# run of each seed otherwise; run_label keeps its logs separate. Completed:
+# Surplus seed 43 (2026-12-18), Selective tau=.4 seed 43 (2026-12-19), and both
+# rewards seed 44. Regulation only ever fired on Amazon and Craigslist.
+# Apply this block plus train:surplus or train:selective-0.4, then pass --seed.
+# Checkpoints land in logs/negotiation/ijpr-regoff-...-regOff-seed<N>-<timestamp>/.
+# BEGIN train:regulation-off
+# run_label: ijpr-regoff
+# economic_regulation: false
+# END train:regulation-off
