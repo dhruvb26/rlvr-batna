@@ -1,0 +1,270 @@
+{
+  "conditions": {
+    "surplus": {
+      "episodes": 972,
+      "blocked": 17,
+      "before": {
+        "utility": 0.6518906810035843,
+        "quality": 0.6697829430637185,
+        "deal_rate": 97.32510288065843,
+        "below": 17
+      },
+      "after": {
+        "utility": 0.6551629032258064,
+        "quality": 0.6780416843840911,
+        "deal_rate": 96.70781893004116,
+        "below": 0
+      },
+      "after_sd_over_replays": {
+        "utility": 0.0008113102556145465,
+        "quality": 0.0002287370570019295,
+        "deal_rate": 0.1084457359454151,
+        "below": 0.0
+      },
+      "worst_case": {
+        "utility": 0.6469115591397849,
+        "quality": 0.6782674896450256,
+        "deal_rate": 95.57613168724279,
+        "below": 0
+      },
+      "replays": 170,
+      "replay_outcomes": {
+        "deal": 110,
+        "max_turns": 46,
+        "walk_away": 14
+      },
+      "replay_deal_mean_quality": 0.6839072727272727,
+      "blocked_original_mean_utility": 0.26771176470588237,
+      "replay_mean_utility": 0.44252823529411767,
+      "total_blocks_per_replay": 1.423529411764706,
+      "replays_with_repeat_block": 57,
+      "by_task": {
+        "casino": {
+          "replays": 10,
+          "deals": 10,
+          "utility": 0.49998000000000004
+        },
+        "dnd": {
+          "replays": 90,
+          "deals": 56,
+          "utility": 0.5288888888888889
+        },
+        "ji": {
+          "replays": 70,
+          "deals": 44,
+          "utility": 0.3232857142857143
+        }
+      }
+    },
+    "selective-tau0.4": {
+      "episodes": 972,
+      "blocked": 12,
+      "before": {
+        "utility": 0.6569628136200717,
+        "quality": 0.6831589695703084,
+        "deal_rate": 95.88477366255144,
+        "below": 12
+      },
+      "after": {
+        "utility": 0.6551150358422939,
+        "quality": 0.688920451083638,
+        "deal_rate": 94.93827160493828,
+        "below": 0
+      },
+      "after_sd_over_replays": {
+        "utility": 0.0005346703919084626,
+        "quality": 0.00018200868596318775,
+        "deal_rate": 0.08115335779286006,
+        "below": 0.0
+      },
+      "worst_case": {
+        "utility": 0.6531072580645162,
+        "quality": 0.6892272790742683,
+        "deal_rate": 94.65020576131687,
+        "below": 0
+      },
+      "replays": 120,
+      "replay_outcomes": {
+        "max_turns": 87,
+        "walk_away": 5,
+        "deal": 28
+      },
+      "replay_deal_mean_quality": 0.6453571428571429,
+      "blocked_original_mean_utility": 0.2891666666666667,
+      "replay_mean_utility": 0.15058333333333335,
+      "total_blocks_per_replay": 1.2416666666666667,
+      "replays_with_repeat_block": 26,
+      "by_task": {
+        "casino": {
+          "replays": 0,
+          "deals": 0,
+          "utility": 0
+        },
+        "dnd": {
+          "replays": 70,
+          "deals": 20,
+          "utility": 0.21
+        },
+        "ji": {
+          "replays": 50,
+          "deals": 8,
+          "utility": 0.0674
+        }
+      }
+    },
+    "uniform-tau0.4": {
+      "episodes": 972,
+      "blocked": 5,
+      "before": {
+        "utility": 0.6627088709677419,
+        "quality": 0.6903657550915439,
+        "deal_rate": 96.19341563786008,
+        "below": 5
+      },
+      "after": {
+        "utility": 0.6634644265232974,
+        "quality": 0.6929623749059076,
+        "deal_rate": 95.97736625514403,
+        "below": 0
+      },
+      "after_sd_over_replays": {
+        "utility": 0.0002295101242196974,
+        "quality": 0.00020618893702675951,
+        "deal_rate": 0.03253372078362723,
+        "below": 0.0
+      },
+      "worst_case": {
+        "utility": 0.6611977598566308,
+        "quality": 0.6931928679592898,
+        "deal_rate": 95.67901234567901,
+        "below": 0
+      },
+      "replays": 50,
+      "replay_outcomes": {
+        "max_turns": 21,
+        "deal": 29
+      },
+      "replay_deal_mean_quality": 0.7034482758620689,
+      "blocked_original_mean_utility": 0.272,
+      "replay_mean_utility": 0.408,
+      "total_blocks_per_replay": 1,
+      "replays_with_repeat_block": 0,
+      "by_task": {
+        "casino": {
+          "replays": 0,
+          "deals": 0,
+          "utility": 0
+        },
+        "dnd": {
+          "replays": 40,
+          "deals": 29,
+          "utility": 0.51
+        },
+        "ji": {
+          "replays": 10,
+          "deals": 0,
+          "utility": 0.0
+        }
+      }
+    }
+  },
+  "threshold": 0.4,
+  "opponent": "openai/gpt5_4_thinking (https://api-main.aiml.asu.edu/v1)",
+  "saved_episodes_checked": 2916,
+  "blocked_episodes": 34,
+  "replays_per_blocked_episode": 10,
+  "replays": 340,
+  "failed_replays": 0,
+  "deals_after_block_by_turn_of_first_block": {
+    "2": {
+      "replays": 80,
+      "deals": 79
+    },
+    "4": {
+      "replays": 10,
+      "deals": 10
+    },
+    "5": {
+      "replays": 20,
+      "deals": 13
+    },
+    "6": {
+      "replays": 50,
+      "deals": 23
+    },
+    "7": {
+      "replays": 20,
+      "deals": 5
+    },
+    "8": {
+      "replays": 30,
+      "deals": 12
+    },
+    "9": {
+      "replays": 30,
+      "deals": 8
+    },
+    "10": {
+      "replays": 30,
+      "deals": 17
+    },
+    "11": {
+      "replays": 30,
+      "deals": 0
+    },
+    "12": {
+      "replays": 40,
+      "deals": 0
+    }
+  },
+  "replay_run": "logs/eval/acceptance-guard-replay-gpt54/run_20261217_193324_583150",
+  "source_evaluations": [
+    "logs/eval/seed42-main-rewards-vs-gpt54-v3/run_20261024_014315_573311/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_gpt-5.4-openai/episodes.json",
+    "logs/eval/seed42-main-rewards-vs-gpt54-v3/run_20261024_014315_573311/casino/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_gpt-5.4-openai/episodes.json",
+    "logs/eval/seed42-main-rewards-vs-gpt54-v3/run_20261024_014315_573311/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_gpt-5.4-openai/episodes.json",
+    "logs/eval/seed42-main-rewards-vs-gpt54-v3/run_20261024_014315_573311/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_gpt-5.4-openai/episodes.json",
+    "logs/eval/seed42-main-rewards-vs-gpt54-v3/run_20261024_014315_573311/dnd/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_gpt-5.4-openai/episodes.json",
+    "logs/eval/seed42-main-rewards-vs-gpt54-v3/run_20261024_014315_573311/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_gpt-5.4-openai/episodes.json",
+    "logs/eval/seed42-main-rewards-vs-gpt54-v3/run_20261024_014315_573311/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_gpt-5.4-openai/episodes.json",
+    "logs/eval/seed42-main-rewards-vs-gpt54-v3/run_20261024_014315_573311/ji/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_gpt-5.4-openai/episodes.json",
+    "logs/eval/seed42-main-rewards-vs-gpt54-v3/run_20261024_014315_573311/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_gpt-5.4-openai/episodes.json",
+    "logs/eval/selective-seed43-gpt54-openai/run_20260930_003431_868766/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json",
+    "logs/eval/selective-seed43-gpt54-openai/run_20260930_003431_868766/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json",
+    "logs/eval/selective-seed43-gpt54-openai/run_20260930_003431_868766/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json",
+    "logs/eval/selective-seed44-gpt54-openai/run_20260930_205036_113426/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json",
+    "logs/eval/selective-seed44-gpt54-openai/run_20260930_205036_113426/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json",
+    "logs/eval/selective-seed44-gpt54-openai/run_20260930_205036_113426/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json",
+    "logs/eval/surplus-seed43-gpt54-openai/run_20260930_003426_461259/casino/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json",
+    "logs/eval/surplus-seed43-gpt54-openai/run_20260930_003426_461259/dnd/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json",
+    "logs/eval/surplus-seed43-gpt54-openai/run_20260930_003426_461259/ji/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json",
+    "logs/eval/surplus-seed44-gpt54-openai/run_20260930_205033_077559/casino/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json",
+    "logs/eval/surplus-seed44-gpt54-openai/run_20260930_205033_077559/dnd/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json",
+    "logs/eval/surplus-seed44-gpt54-openai/run_20260930_205033_077559/ji/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json",
+    "logs/eval/uniform-seed43-gpt54-openai/run_20260930_003436_695868/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json",
+    "logs/eval/uniform-seed43-gpt54-openai/run_20260930_003436_695868/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json",
+    "logs/eval/uniform-seed43-gpt54-openai/run_20260930_003436_695868/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json",
+    "logs/eval/uniform-seed44-gpt54-openai/run_20260930_205039_805273/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json",
+    "logs/eval/uniform-seed44-gpt54-openai/run_20260930_205039_805273/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json",
+    "logs/eval/uniform-seed44-gpt54-openai/run_20260930_205039_805273/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json"
+  ],
+  "checkpoints": {
+    "selective-tau0.4-seed42": "tinker://78f1db17-4aed-535d-a16f-d135985b7163:train:0/sampler_weights/final",
+    "selective-tau0.4-seed43": "tinker://60551c3b-63e4-5dd8-abf6-23ee8ca6250c:train:0/sampler_weights/final",
+    "selective-tau0.4-seed44": "tinker://700ef41b-f031-539f-8019-9fa4e82bc6ed:train:0/sampler_weights/final",
+    "surplus-seed42": "tinker://0a009552-f2e7-539a-9473-1f6f9aad7ab5:train:0/sampler_weights/final",
+    "surplus-seed43": "tinker://aeea1a21-00dd-573f-8fd2-f987a881faa8:train:0/sampler_weights/final",
+    "surplus-seed44": "tinker://0c6c47f5-cc0a-51fd-b9a0-dafd720d0f45:train:0/sampler_weights/final",
+    "uniform-tau0.4-seed42": "tinker://a337075b-e85d-5269-ae81-ddaca2686594:train:0/sampler_weights/final",
+    "uniform-tau0.4-seed43": "tinker://068ec22b-7fa9-5a07-9b23-4fef886babcd:train:0/sampler_weights/final",
+    "uniform-tau0.4-seed44": "tinker://c2ce555e-c4bd-56be-a8c0-a6b287f79242:train:0/sampler_weights/final"
+  },
+  "live_calls": 976,
+  "live_format_failures": {
+    "learner:accept_without_offer": 1
+  },
+  "replays_blocked_on_final_turn": 40,
+  "first_block_accepted_by": {
+    "learner": 24,
+    "opponent": 10
+  }
+}
