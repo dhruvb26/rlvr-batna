@@ -158,6 +158,7 @@ def discover(log_dir, config, *, minimum_models=2):
         episodes, sha = load_cell(path, meta)
         # Keep the fields needed for pairing, not entire conversation transcripts.
         groups[key] = {
+            "route": meta["opponent"],
             "episodes": {
                 k: {f: e.get(f) for f in (*ASSIGNMENTS, "outcome", "bargained_ratio")}
                 for k, e in episodes.items()
@@ -183,7 +184,33 @@ def discover(log_dir, config, *, minimum_models=2):
         )
     if not groups:
         raise ValueError("No saved evaluations match the configured models")
+    pool_routes(groups, config.get("opponent_routes", {}))
     return groups, sources
+
+
+def pool_routes(groups, routes):
+    """Treat one opponent served through another API route as the same opponent.
+
+    ``routes`` maps a saved opponent label to the label whose cells it joins,
+    such as the same model reached through a different gateway. Only the
+    comparison group may differ; protocol, regulation and decoding must match.
+    """
+    for route, target in routes.items():
+        for cell in groups.values():
+            if cell["route"] != route:
+                continue
+            # Only the comparison group may differ from the target route's cells.
+            matches = {
+                g["signature"]
+                for g in groups.values()
+                if g["route"] == target and g["signature"][1:] == cell["signature"][1:]
+            }
+            if len(matches) != 1:
+                raise ValueError(
+                    f"Route {route} needs exactly one matching {target} signature, found {len(matches)}"
+                )
+            (cell["signature"],) = matches
+            cell["pooled_route"] = route
 
 
 def make_arrays(
@@ -383,9 +410,13 @@ def print_results(result):
     }
     previous = None
     for test in result["tests"]:
-        key = test["opponent"], test["reference"], test["treatment"]
+        scope = ", ".join(test.get("datasets", []))
+        key = test["opponent"], test["reference"], test["treatment"], scope
         if key != previous:
-            print(f"\n{test['opponent']}: {test['treatment']} - {test['reference']}")
+            print(
+                f"\n{test['opponent']}: {test['treatment']} - {test['reference']}"
+                + (f" [{scope}]" if scope else "")
+            )
             previous = key
         scale = 100 if test["metric"] == "pooled_closure" else 1
         lo, hi = (x * scale for x in test["scenario_bootstrap_ci95"])
@@ -398,8 +429,10 @@ def print_results(result):
         )
     print("\nMatched-scenario accounting (not causal effects):")
     for item in result["decompositions"]:
+        scope = ", ".join(item.get("datasets", []))
         print(
-            f"  {item['opponent']}: {item['treatment']} - {item['reference']}: "
+            f"  {item['opponent']}: {item['treatment']} - {item['reference']}"
+            f"{f' [{scope}]' if scope else ''}: "
             f"both={item['both_deal']:+.6f}, lost={item['lost_deals']:+.6f}, "
             f"gained={item['gained_deals']:+.6f}, net={item['net']:+.6f}"
         )
@@ -410,16 +443,72 @@ def print_results(result):
         print(f"Unavailable: {unavailable}")
 
 
+FAMILY_EXTENSIONS = {"add_sources": "sources", "add_models": "models", "add_opponents": "opponents"}
+
+
+def family_configs(config):
+    """Yield (name, config) for the top-level family and each listed family.
+
+    Every family is its own Holm correction family. A family inherits the
+    top-level settings; its keys replace them, except add_sources (appended),
+    add_models and add_opponents (merged).
+    """
+    base = {k: v for k, v in config.items() if k not in ("families", "name")}
+    yield config.get("name", "main"), base
+    for family in config.get("families", []):
+        merged = dict(base)
+        for key, value in family.items():
+            if key == "name":
+                continue
+            if key in FAMILY_EXTENSIONS:
+                target = FAMILY_EXTENSIONS[key]
+                current = merged.get(target, [] if key == "add_sources" else {})
+                merged[target] = current + value if key == "add_sources" else {**current, **value}
+            else:
+                merged[key] = value
+        yield family["name"], merged
+
+
 def run_statistics(
     log_dir="logs/eval",
     config_path="configs/stats.yaml",
     output_dir="logs/stats",
     permutations=20000,
     bootstrap_reps=4000,
+    families=None,
 ):
+    """Run every configured family; each gets its own Holm correction and folder.
+
+    A config without ``families`` writes to output_dir itself, as before.
+    ``families`` limits the run to the named families.
+    """
+    config = yaml.safe_load(Path(config_path).read_text())
+    if "families" not in config:
+        if families:
+            raise ValueError("--family needs a config with a families list")
+        return run_family(config, log_dir, output_dir, permutations, bootstrap_reps)
+    configured = dict(family_configs(config))
+    unknown = sorted(set(families or ()) - set(configured))
+    if unknown:
+        raise ValueError(f"Unknown families {unknown}; configured: {sorted(configured)}")
+    results = {}
+    for name, family in configured.items():
+        if families and name not in families:
+            continue
+        print(f"\n=== Family {name} ===", flush=True)
+        results[name] = run_family(
+            family, log_dir, Path(output_dir) / name, permutations, bootstrap_reps
+        )
+    return results
+
+
+def run_family(config, log_dir, output_dir, permutations=20000, bootstrap_reps=4000):
     if permutations < 1 or bootstrap_reps < 1:
         raise ValueError("Resampling counts must be positive")
-    config = yaml.safe_load(Path(config_path).read_text())
+    metrics = config.get("metrics", list(METRICS))
+    if not metrics or any(m not in METRICS for m in metrics):
+        raise ValueError(f"metrics must be a nonempty subset of {METRICS}")
+    per_dataset = config.get("per_dataset", False)
     groups, sources = discover(log_dir, config)
     print(
         f"Loaded {len(sources)} saved dataset cells; computing paired statistics.",
@@ -427,6 +516,10 @@ def run_statistics(
     )
     seeds = sorted(config.get("seeds", {k[2] for k in groups}))
     datasets = sorted(config.get("datasets", {k[3] for k in groups}))
+    # Per-dataset families test each dataset separately, in the listed order.
+    dataset_sets = (
+        [[d] for d in config.get("datasets", datasets)] if per_dataset else [datasets]
+    )
     if not seeds or not datasets:
         raise ValueError("At least one seed and dataset are required")
     batches = config.get("batches", [{"comparisons": config.get("comparisons", [])}])
@@ -473,64 +566,70 @@ def run_statistics(
                 comparison_seeds = (
                     [treatment_seed] if fixed_reference and fixed_treatment else seeds
                 )
-                arrays = make_arrays(
-                    groups,
-                    opponent,
-                    reference,
-                    treatment,
-                    comparison_seeds,
-                    datasets,
-                    reference_seed=reference_seed,
-                    treatment_seed=treatment_seed,
-                )
-                observed, seed_d, ps = paired_test(arrays, rng, reps=permutations)
-                ci = bootstrap(arrays, brng, reps=bootstrap_reps)
-                contribution = decomposition(arrays)
-                if not math.isclose(contribution["net"], observed[0], abs_tol=1e-12):
-                    raise ValueError(
-                        "Decomposition does not reconcile with utility difference"
+                for dataset_set in dataset_sets:
+                    arrays = make_arrays(
+                        groups,
+                        opponent,
+                        reference,
+                        treatment,
+                        comparison_seeds,
+                        dataset_set,
+                        reference_seed=reference_seed,
+                        treatment_seed=treatment_seed,
                     )
-                decompositions.append(
-                    {
-                        "opponent": opponent,
-                        "reference": reference,
-                        "treatment": treatment,
-                        **contribution,
-                    }
-                )
-                for i, metric in enumerate(METRICS):
-                    tests.append(
+                    observed, seed_d, ps = paired_test(arrays, rng, reps=permutations)
+                    ci = bootstrap(arrays, brng, reps=bootstrap_reps)
+                    contribution = decomposition(arrays)
+                    if not math.isclose(contribution["net"], observed[0], abs_tol=1e-12):
+                        raise ValueError(
+                            "Decomposition does not reconcile with utility difference"
+                        )
+                    scope = {"datasets": dataset_set} if per_dataset else {}
+                    decompositions.append(
                         {
                             "opponent": opponent,
+                            **scope,
                             "reference": reference,
                             "treatment": treatment,
-                            "metric": metric,
-                            "delta": float(observed[i]),
-                            "seed_differences": seed_d[i].tolist(),
-                            "seed_difference_sample_sd": float(
-                                np.std(seed_d[i], ddof=1)
-                            )
-                            if len(comparison_seeds) > 1
-                            else None,
-                            "scenario_permutation_p": float(ps[i]),
-                            "seed_exact_signflip_p": None
-                            if fixed_reference or fixed_treatment
-                            else seed_signflip(seed_d[i]),
-                            "reference_mode": "fixed_evaluation"
-                            if fixed_reference
-                            else "paired_training_seeds",
-                            "reference_seeds": [reference_seed]
-                            if fixed_reference
-                            else seeds,
-                            "treatment_seeds": [treatment_seed]
-                            if fixed_treatment
-                            else seeds,
-                            "treatment_mode": "fixed_evaluation"
-                            if fixed_treatment
-                            else "paired_training_seeds",
-                            "scenario_bootstrap_ci95": ci[i].tolist(),
+                            **contribution,
                         }
                     )
+                    for i, metric in enumerate(METRICS):
+                        if metric not in metrics:
+                            continue
+                        tests.append(
+                            {
+                                "opponent": opponent,
+                                **scope,
+                                "reference": reference,
+                                "treatment": treatment,
+                                "metric": metric,
+                                "delta": float(observed[i]),
+                                "seed_differences": seed_d[i].tolist(),
+                                "seed_difference_sample_sd": float(
+                                    np.std(seed_d[i], ddof=1)
+                                )
+                                if len(comparison_seeds) > 1
+                                else None,
+                                "scenario_permutation_p": float(ps[i]),
+                                "seed_exact_signflip_p": None
+                                if fixed_reference or fixed_treatment
+                                else seed_signflip(seed_d[i]),
+                                "reference_mode": "fixed_evaluation"
+                                if fixed_reference
+                                else "paired_training_seeds",
+                                "reference_seeds": [reference_seed]
+                                if fixed_reference
+                                else seeds,
+                                "treatment_seeds": [treatment_seed]
+                                if fixed_treatment
+                                else seeds,
+                                "treatment_mode": "fixed_evaluation"
+                                if fixed_treatment
+                                else "paired_training_seeds",
+                                "scenario_bootstrap_ci95": ci[i].tolist(),
+                            }
+                        )
     if not tests:
         raise ValueError("No requested comparisons are available")
     expected = config.get("expected_test_count")
@@ -550,6 +649,10 @@ def run_statistics(
         "permutation_replicates": permutations,
         "bootstrap_replicates": bootstrap_reps,
         "holm_family_size": len(tests),
+        "per_dataset": per_dataset,
+        "pooled_route_cells": sorted(
+            [list(k) for k, g in groups.items() if "pooled_route" in g]
+        ),
         "sources": sources,
         "tests": tests,
         "decompositions": decompositions,

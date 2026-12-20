@@ -2,9 +2,14 @@
 # Input root: --log-dir (default logs/eval). JSON output: --output-dir
 # (default logs/stats). This config selects saved logs; it launches no models.
 #
+# The top-level settings are the main family. Each entry under `families` at
+# the end of this file is a further family for one paper table. Every family
+# gets its own Holm correction and its own folder under --output-dir.
+#
 # Safety check: 45 comparisons x 2 opponents x 3 metrics = 270 tests.
 # Metrics: utility, deal rate, conditional BR. Update/remove this count when
-# changing comparisons. All tests in this invocation share one Holm family.
+# changing comparisons. All tests of one family share one Holm correction.
+name: main
 expected_test_count: 270
 
 # List of folders/globs relative to --log-dir, searched recursively.
@@ -120,7 +125,7 @@ batches:
   # Each item names model aliases: effect = treatment minus reference.
   # An item may add opponents: [alias, ...]. Define each pair only once.
   # Models marked fixed_reference can be used on either side.
-  comparisons:
+  comparisons: &main_comparisons
   # 1. Every other learner vs untrained Qwen (14 pairs).
   - reference: Qwen3.6-35B
     treatment: Surplus
@@ -221,3 +226,98 @@ batches:
 include_opponents:
 - GPT-5.4
 - Qwen3.6 native
+
+# Further families, one per paper table. A family inherits everything above;
+# its keys replace the inherited ones, except add_sources (appended) and
+# add_models / add_opponents (merged). Optional keys:
+#   opponent_routes: saved opponent label -> label whose cells it joins, for
+#     one model served through two API routes. All other settings must match.
+#   per_dataset: true tests each dataset separately, in the order listed.
+#   metrics: subset of the three metrics to report and correct.
+families:
+# Main family plus the multi-only Surplus control: 48 comparisons x 2
+# opponents x 3 metrics. The control's GPT cells were served through ASU
+# CreateAI and are pooled with the direct OpenAI cells. The new comparisons
+# are a second batch so the 270 existing raw p-values do not change.
+- name: main-with-multi-only-surplus
+  expected_test_count: 288
+  add_sources:
+  - multi-only-surplus-seed42-step80-three-opponents/run_*/*/*_vs_qwen3.6-35b-a3b-tinker-nonthinking
+  - multi-only-surplus-seed43-step80-three-opponents/run_*/*/*_vs_qwen3.6-35b-a3b-tinker-nonthinking
+  - multi-only-surplus-seed44-step80-three-opponents/run_*/*/*_vs_qwen3.6-35b-a3b-tinker-nonthinking
+  - multi-only-surplus-seed42-step80-gpt-asu-createai/run_*/*/*_vs_gpt-5.4-asu-createai
+  - multi-only-surplus-seed43-step80-three-opponents/run_*/*/*_vs_gpt-5.4-asu-createai
+  - multi-only-surplus-seed44-step80-three-opponents/run_*/*/*_vs_gpt-5.4-asu-createai
+  - multi-only-surplus-seed42-step80-gpt-asu-createai/run_*/*/*_vs_gpt-5.4-mini-asu-createai
+  - multi-only-surplus-seed43-step80-three-opponents/run_*/*/*_vs_gpt-5.4-mini-asu-createai
+  - multi-only-surplus-seed44-step80-three-opponents/run_*/*/*_vs_gpt-5.4-mini-asu-createai
+  add_models: &multi_only_surplus_model
+    Multi-only Surplus: qwen3\.6-35b-a3b-multi-only-surplus-seed(?P<seed>\d+)-step80
+  add_opponents: &createai_aliases
+    gpt-5.4-asu-createai: GPT-5.4
+    gpt-5.4-mini-asu-createai: GPT-5.4-mini
+  opponent_routes: &createai_routes
+    gpt-5.4-asu-createai: gpt-5.4-openai
+    gpt-5.4-mini-asu-createai: gpt-5.4-mini
+  batches:
+  - permutation_seed: 20261024
+    bootstrap_seed: 20261025
+    comparisons: *main_comparisons
+  - permutation_seed: 20261024
+    bootstrap_seed: 20261025
+    comparisons:
+    - reference: Multi-only Surplus
+      treatment: Multi-only Selective .4
+    - reference: Qwen3.6-35B
+      treatment: Multi-only Surplus
+    - reference: Surplus
+      treatment: Multi-only Surplus
+
+# Training without economic regulation (reviewer round 2, comment 3). Surplus
+# and Selective .4 trained with regulation off, against each other and against
+# their regulated runs of the same seed; the regulated Selective - Surplus gap
+# is included for reference. Evaluation regulation is on. 4 comparisons x
+# 3 opponents x 3 metrics = 36 tests. Seeds 43 and 44 are paired by seed; add a
+# seed to `seeds` once both regulation-off runs of that seed are trained and
+# evaluated. Seed 42 is excluded: its regulated runs used the v2 parser. The new GPT cells
+# were served through ASU CreateAI and are pooled with the direct OpenAI cells.
+- &regulation_off_family
+  name: regulation-off-five-dataset
+  expected_test_count: 36
+  seeds: [43, 44]
+  # Own source list (replaces the main one), so these families run from the
+  # R1 #3 raw-data zip alone.
+  sources:
+  - regoff-surplus-seed43-step80-three-opponents/run_20261219_183159_880534
+  - regoff-selective-seed43-step80-three-opponents/run_20261220_052513_211508
+  - regoff-seed44-step80-three-opponents/run_20261220_174416_316851
+  - surplus-seed43-gpt54-openai/run_20260930_003426_461259
+  - surplus-seed44-gpt54-openai/run_20260930_205033_077559
+  - selective-seed43-gpt54-openai/run_20260930_003431_868766
+  - selective-seed44-gpt54-openai/run_20260930_205036_113426
+  - opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178
+  - opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506
+  add_models:
+    Surplus regOff: qwen3\.6-35b-a3b-regoff-surplus-seed(?P<seed>\d+)-step80
+    Selective .4 regOff: qwen3\.6-35b-a3b-regoff-selective-tau0\.4-seed(?P<seed>\d+)-step80
+  add_opponents: *createai_aliases
+  opponent_routes: *createai_routes
+  include_opponents: [GPT-5.4, GPT-5.4-mini, Qwen3.6 native]
+  batches:
+  - permutation_seed: 20261024
+    bootstrap_seed: 20261025
+    comparisons:
+    - reference: Surplus regOff
+      treatment: Selective .4 regOff
+    - reference: Surplus
+      treatment: Selective .4
+    - reference: Surplus
+      treatment: Surplus regOff
+    - reference: Selective .4
+      treatment: Selective .4 regOff
+- <<: *regulation_off_family
+  name: regulation-off-price
+  datasets: [amazon, craigslist]
+- <<: *regulation_off_family
+  name: regulation-off-multi-issue
+  datasets: [casino, dnd, ji]

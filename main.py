@@ -81,6 +81,12 @@ def cli():
         default="logs/stats",
         help="Directory for reusable JSON results (tables print to the terminal)",
     )
+    stats_parser.add_argument(
+        "--family",
+        action="append",
+        metavar="NAME",
+        help="Run only this family from the config (repeatable; default: all)",
+    )
     stats_parser.add_argument("--permutations", type=int, default=20000)
     stats_parser.add_argument("--bootstrap-reps", type=int, default=4000)
 
@@ -132,6 +138,7 @@ def cli():
                 output_dir=args.output_dir,
                 permutations=args.permutations,
                 bootstrap_reps=args.bootstrap_reps,
+                families=args.family,
             )
         except (ValueError, OSError) as exc:
             stats_parser.error(str(exc))

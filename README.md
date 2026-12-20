@@ -234,8 +234,13 @@ Run from the repository root:
 .venv/bin/python main.py stats
 ```
 
-Reads `logs/eval/` using `configs/stats.yaml`, prints the results, and saves
-`logs/stats/statistical_tests.json`.
+Reads `logs/eval/` using `configs/stats.yaml` and prints the results. This is
+the only implementation of the significance tests. The config's top-level
+settings are the main family and each entry under `families` is one more
+family, usually one paper table. Every family gets its own Holm correction and
+saves `logs/stats/<family>/statistical_tests.json`. A config without `families`
+saves `logs/stats/statistical_tests.json`.
+Add `--family NAME` (repeatable) to run only some families.
 
 To use different logs, comparisons, or an output directory:
 
@@ -253,6 +258,13 @@ Copy `configs/stats.yaml` and edit:
 - `seeds`, `datasets`, and `include_opponents`: evaluations to include.
 - `batches[].comparisons`: reference and treatment model aliases. Update or remove
   `expected_test_count` when changing comparisons.
+- `families`: further Holm families. Each inherits the top-level settings and
+  replaces any key it sets; `add_sources`, `add_models` and `add_opponents`
+  extend the inherited values.
+- `per_dataset: true`: test each dataset separately instead of pooling them.
+- `metrics`: the subset of metrics to report and correct.
+- `opponent_routes`: pool one opponent served through two API routes, when
+  every other evaluation setting matches.
 
 Keep each run's `episodes.json`, `metrics.json`, and dataset `manifest.json`.
 Compared runs must use matching scenarios and compatible evaluation settings.
