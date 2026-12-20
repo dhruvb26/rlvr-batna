@@ -1,0 +1,4243 @@
+{
+ "cells": [
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/surplus-gpt54-turn-limit/run_20260929_162516_927539/amazon/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_gpt-5.4/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/surplus-gpt54-turn-limit/run_20260929_162516_927539/casino/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_gpt-5.4/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/surplus-gpt54-turn-limit/run_20260929_162516_927539/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_gpt-5.4/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/surplus-gpt54-turn-limit/run_20260929_162516_927539/dnd/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_gpt-5.4/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/surplus-gpt54-turn-limit/run_20260929_162516_927539/ji/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_gpt-5.4/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/threshold-gpt54-turn-limit/run_20260929_162520_330962/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_gpt-5.4/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/threshold-gpt54-turn-limit/run_20260929_162520_330962/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_gpt-5.4/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/threshold-gpt54-turn-limit/run_20260929_162520_330962/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_gpt-5.4/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/threshold-gpt54-turn-limit/run_20260929_162520_330962/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_gpt-5.4/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/threshold-gpt54-turn-limit/run_20260929_162520_330962/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_gpt-5.4/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/surplus-seed43-gpt54-openai/run_20260930_003426_461259/amazon/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/surplus-seed43-gpt54-openai/run_20260930_003426_461259/casino/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/surplus-seed43-gpt54-openai/run_20260930_003426_461259/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/surplus-seed43-gpt54-openai/run_20260930_003426_461259/dnd/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/surplus-seed43-gpt54-openai/run_20260930_003426_461259/ji/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/surplus-seed44-gpt54-openai/run_20260930_205033_077559/amazon/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/surplus-seed44-gpt54-openai/run_20260930_205033_077559/casino/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/surplus-seed44-gpt54-openai/run_20260930_205033_077559/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/surplus-seed44-gpt54-openai/run_20260930_205033_077559/dnd/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/surplus-seed44-gpt54-openai/run_20260930_205033_077559/ji/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/selective-seed43-gpt54-openai/run_20260930_003431_868766/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/selective-seed43-gpt54-openai/run_20260930_003431_868766/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/selective-seed43-gpt54-openai/run_20260930_003431_868766/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/selective-seed43-gpt54-openai/run_20260930_003431_868766/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/selective-seed43-gpt54-openai/run_20260930_003431_868766/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/selective-seed44-gpt54-openai/run_20260930_205036_113426/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/selective-seed44-gpt54-openai/run_20260930_205036_113426/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/selective-seed44-gpt54-openai/run_20260930_205036_113426/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/selective-seed44-gpt54-openai/run_20260930_205036_113426/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/selective-seed44-gpt54-openai/run_20260930_205036_113426/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/uniform-gpt54-openai/run_20260929_201408_678159/amazon/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/uniform-gpt54-openai/run_20260929_201408_678159/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/uniform-gpt54-openai/run_20260929_201408_678159/craigslist/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/uniform-gpt54-openai/run_20260929_201408_678159/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/uniform-gpt54-openai/run_20260929_201408_678159/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/uniform-seed43-gpt54-openai/run_20260930_003436_695868/amazon/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/uniform-seed43-gpt54-openai/run_20260930_003436_695868/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/uniform-seed43-gpt54-openai/run_20260930_003436_695868/craigslist/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/uniform-seed43-gpt54-openai/run_20260930_003436_695868/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/uniform-seed43-gpt54-openai/run_20260930_003436_695868/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/uniform-seed44-gpt54-openai/run_20260930_205039_805273/amazon/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/uniform-seed44-gpt54-openai/run_20260930_205039_805273/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/uniform-seed44-gpt54-openai/run_20260930_205039_805273/craigslist/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/uniform-seed44-gpt54-openai/run_20260930_205039_805273/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/uniform-seed44-gpt54-openai/run_20260930_205039_805273/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/amazon/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/amazon/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/amazon/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/amazon/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/amazon/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/amazon/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/casino/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/casino/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/casino/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/craigslist/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/craigslist/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/craigslist/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/dnd/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/dnd/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/dnd/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/ji/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/ji/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/ji/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/gpt-5.4-mini-all-seeds/run_20261001_165840_762178/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/amazon/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/amazon/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/amazon/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/amazon/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/amazon/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/amazon/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/casino/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/casino/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/casino/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/craigslist/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/craigslist/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/craigslist/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/dnd/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/dnd/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/dnd/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/ji/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/ji/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/ji/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3.6-35b-a3b-tinker-all-seeds/run_20261001_050210_578506/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/amazon/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/amazon/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/amazon/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/amazon/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/amazon/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/amazon/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/casino/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/casino/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/casino/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/craigslist/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/craigslist/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/craigslist/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/dnd/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/dnd/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/dnd/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/ji/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/ji/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/ji/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-instruct-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-instruct-2507-all-seeds/run_20261001_164920_324518/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_qwen3-30b-a3b-instruct-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/amazon/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/amazon/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/amazon/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/amazon/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/amazon/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/amazon/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/casino/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/casino/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/casino/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/craigslist/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/craigslist/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/craigslist/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/dnd/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/dnd/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/dnd/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/ji/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/ji/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/ji/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-30b-a3b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-30b-a3b-thinking-2507-all-seeds/run_20261001_173156_755265/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_qwen3-30b-a3b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/amazon/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/amazon/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/amazon/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/amazon/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/amazon/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/amazon/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/casino/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/casino/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/casino/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/craigslist/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/craigslist/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/craigslist/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/dnd/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/dnd/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/dnd/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/ji/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/ji/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/ji/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-2507-all-seeds/run_20261001_194631_549665/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_qwen3-235b-a22b-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/amazon/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/amazon/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/amazon/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/amazon/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/amazon/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/amazon/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/casino/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/casino/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/casino/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/craigslist/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/craigslist/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/craigslist/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/dnd/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/dnd/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/dnd/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/ji/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/ji/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/ji/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "qwen3-235b-a22b-thinking-2507",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/qwen3-235b-a22b-thinking-2507-all-seeds/run_20261001_203911_841291/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_qwen3-235b-a22b-thinking-2507/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/amazon/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/amazon/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/amazon/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/amazon/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/amazon/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/amazon/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/casino/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/casino/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/casino/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/craigslist/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/craigslist/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/craigslist/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/dnd/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/dnd/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/dnd/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/ji/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/ji/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/ji/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "llama-4-maverick",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/llama-4-maverick-all-seeds/run_20261001_221027_930393/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_llama-4-maverick/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/amazon/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/amazon/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/amazon/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/amazon/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/amazon/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/amazon/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/casino/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/casino/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/casino/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/casino/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/casino/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/craigslist/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/craigslist/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/craigslist/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/dnd/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/dnd/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/dnd/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/dnd/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/dnd/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/ji/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/ji/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/ji/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/ji/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed42-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed43-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "kimi-k2-thinking",
+   "method": "uniform",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/opponents/kimi-k2-thinking-2048-completed-matrix/ji/qwen3.6-35b-a3b-uniform-tau0.4-temp1-seed44-step80_vs_kimi-k2-thinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/selective-tau0.6-seed42-gpt54-openai/run_20261002_200225_653032/amazon/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed42-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/selective-tau0.6-seed42-gpt54-openai/run_20261002_200225_653032/casino/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed42-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/selective-tau0.6-seed42-gpt54-openai/run_20261002_200225_653032/craigslist/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed42-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/selective-tau0.6-seed42-gpt54-openai/run_20261002_200225_653032/dnd/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed42-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/selective-tau0.6-seed42-gpt54-openai/run_20261002_200225_653032/ji/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed42-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/selective-tau0.6-seed43-gpt54-openai/run_20261002_201301_576021/amazon/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/selective-tau0.6-seed43-gpt54-openai/run_20261002_201301_576021/casino/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/selective-tau0.6-seed43-gpt54-openai/run_20261002_201301_576021/craigslist/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/selective-tau0.6-seed43-gpt54-openai/run_20261002_201301_576021/dnd/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/selective-tau0.6-seed43-gpt54-openai/run_20261002_201301_576021/ji/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/selective-tau0.6-seed44-gpt54-openai/run_20261002_221948_594097/amazon/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/selective-tau0.6-seed44-gpt54-openai/run_20261002_221948_594097/casino/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/selective-tau0.6-seed44-gpt54-openai/run_20261002_221948_594097/craigslist/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/selective-tau0.6-seed44-gpt54-openai/run_20261002_221948_594097/dnd/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/selective-tau0.6-seed44-gpt54-openai/run_20261002_221948_594097/ji/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/selective-tau0.6-gpt54-mini-all-seeds/run_20261002_232636_287309/amazon/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed42-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/selective-tau0.6-gpt54-mini-all-seeds/run_20261002_232636_287309/amazon/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed43-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/selective-tau0.6-gpt54-mini-all-seeds/run_20261002_232636_287309/amazon/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed44-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/selective-tau0.6-gpt54-mini-all-seeds/run_20261002_232636_287309/casino/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed42-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/selective-tau0.6-gpt54-mini-all-seeds/run_20261002_232636_287309/casino/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed43-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/selective-tau0.6-gpt54-mini-all-seeds/run_20261002_232636_287309/casino/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed44-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/selective-tau0.6-gpt54-mini-all-seeds/run_20261002_232636_287309/craigslist/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed42-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/selective-tau0.6-gpt54-mini-all-seeds/run_20261002_232636_287309/craigslist/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed43-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/selective-tau0.6-gpt54-mini-all-seeds/run_20261002_232636_287309/craigslist/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed44-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/selective-tau0.6-gpt54-mini-all-seeds/run_20261002_232636_287309/dnd/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed42-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/selective-tau0.6-gpt54-mini-all-seeds/run_20261002_232636_287309/dnd/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed43-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/selective-tau0.6-gpt54-mini-all-seeds/run_20261002_232636_287309/dnd/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed44-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/selective-tau0.6-gpt54-mini-all-seeds/run_20261002_232636_287309/ji/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed42-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/selective-tau0.6-gpt54-mini-all-seeds/run_20261002_232636_287309/ji/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed43-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "GPT-5.4-mini",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/selective-tau0.6-gpt54-mini-all-seeds/run_20261002_232636_287309/ji/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed44-step80_vs_gpt-5.4-mini/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/selective-tau0.6-qwen36-tinker-all-seeds/run_20261003_233839_379642/amazon/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed42-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/selective-tau0.6-qwen36-tinker-all-seeds/run_20261003_233839_379642/amazon/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed43-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/selective-tau0.6-qwen36-tinker-all-seeds/run_20261003_233839_379642/amazon/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed44-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 42,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/selective-tau0.6-qwen36-tinker-all-seeds/run_20261003_233839_379642/casino/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed42-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 43,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/selective-tau0.6-qwen36-tinker-all-seeds/run_20261003_233839_379642/casino/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed43-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 44,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/selective-tau0.6-qwen36-tinker-all-seeds/run_20261003_233839_379642/casino/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed44-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/selective-tau0.6-qwen36-tinker-all-seeds/run_20261003_233839_379642/craigslist/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed42-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/selective-tau0.6-qwen36-tinker-all-seeds/run_20261003_233839_379642/craigslist/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed43-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/selective-tau0.6-qwen36-tinker-all-seeds/run_20261003_233839_379642/craigslist/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed44-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 42,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/selective-tau0.6-qwen36-tinker-all-seeds/run_20261003_233839_379642/dnd/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed42-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 43,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/selective-tau0.6-qwen36-tinker-all-seeds/run_20261003_233839_379642/dnd/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed43-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 44,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/selective-tau0.6-qwen36-tinker-all-seeds/run_20261003_233839_379642/dnd/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed44-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 42,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/selective-tau0.6-qwen36-tinker-all-seeds/run_20261003_233839_379642/ji/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed42-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 43,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/selective-tau0.6-qwen36-tinker-all-seeds/run_20261003_233839_379642/ji/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed43-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "main",
+   "opponent": "Qwen3.6 native",
+   "method": "selective",
+   "tau": 0.6,
+   "seed": 44,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/selective-tau0.6-qwen36-tinker-all-seeds/run_20261003_233839_379642/ji/qwen3.6-35b-a3b-selective-tau0.6-temp1-seed44-step80_vs_qwen3.6-35b-a3b-tinker-nonthinking/episodes.json"
+  },
+  {
+   "panel": "base",
+   "opponent": "GPT-5.4",
+   "method": "base",
+   "tau": 0,
+   "seed": 0,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/base-qwen36-gpt54-openai/run_20261004_202248_117114/amazon/qwen3.6-35b-a3b-untrained-nonthinking_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "base",
+   "opponent": "GPT-5.4",
+   "method": "base",
+   "tau": 0,
+   "seed": 0,
+   "dataset": "casino",
+   "episodes_file": "logs/eval/base-qwen36-gpt54-openai/run_20261004_202248_117114/casino/qwen3.6-35b-a3b-untrained-nonthinking_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "base",
+   "opponent": "GPT-5.4",
+   "method": "base",
+   "tau": 0,
+   "seed": 0,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/base-qwen36-gpt54-openai/run_20261004_202248_117114/craigslist/qwen3.6-35b-a3b-untrained-nonthinking_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "base",
+   "opponent": "GPT-5.4",
+   "method": "base",
+   "tau": 0,
+   "seed": 0,
+   "dataset": "dnd",
+   "episodes_file": "logs/eval/base-qwen36-gpt54-openai/run_20261004_202248_117114/dnd/qwen3.6-35b-a3b-untrained-nonthinking_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "base",
+   "opponent": "GPT-5.4",
+   "method": "base",
+   "tau": 0,
+   "seed": 0,
+   "dataset": "ji",
+   "episodes_file": "logs/eval/base-qwen36-gpt54-openai/run_20261004_202248_117114/ji/qwen3.6-35b-a3b-untrained-nonthinking_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "regulation_off",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/regulation-off-gpt54-price/run_20261004_180707_451614/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "regulation_off",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/regulation-off-gpt54-price/run_20261004_180707_451614/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "regulation_off",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/regulation-off-gpt54-price/run_20261004_180707_451614/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "regulation_off",
+   "opponent": "GPT-5.4",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/regulation-off-gpt54-price/run_20261004_180707_451614/amazon/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "regulation_off",
+   "opponent": "GPT-5.4",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/regulation-off-gpt54-price/run_20261004_180707_451614/amazon/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "regulation_off",
+   "opponent": "GPT-5.4",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/regulation-off-gpt54-price/run_20261004_180707_451614/amazon/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "regulation_off",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/regulation-off-gpt54-price/run_20261004_180707_451614/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "regulation_off",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/regulation-off-gpt54-price/run_20261004_180707_451614/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "regulation_off",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/regulation-off-gpt54-price/run_20261004_180707_451614/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "regulation_off",
+   "opponent": "GPT-5.4",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/regulation-off-gpt54-price/run_20261004_180707_451614/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "regulation_off",
+   "opponent": "GPT-5.4",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 43,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/regulation-off-gpt54-price/run_20261004_180707_451614/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed43-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "regulation_off",
+   "opponent": "GPT-5.4",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 44,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/regulation-off-gpt54-price/run_20261004_180707_451614/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed44-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "regulation_on_fresh",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/regulation-on-seed42-gpt54-price/run_20261004_192929_527636/amazon/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "regulation_on_fresh",
+   "opponent": "GPT-5.4",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "amazon",
+   "episodes_file": "logs/eval/regulation-on-seed42-gpt54-price/run_20261004_192929_527636/amazon/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "regulation_on_fresh",
+   "opponent": "GPT-5.4",
+   "method": "selective",
+   "tau": 0.4,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/regulation-on-seed42-gpt54-price/run_20261004_192929_527636/craigslist/qwen3.6-35b-a3b-selective-tau0.4-temp1-seed42-step80_vs_gpt-5.4-openai/episodes.json"
+  },
+  {
+   "panel": "regulation_on_fresh",
+   "opponent": "GPT-5.4",
+   "method": "surplus",
+   "tau": 0,
+   "seed": 42,
+   "dataset": "craigslist",
+   "episodes_file": "logs/eval/regulation-on-seed42-gpt54-price/run_20261004_192929_527636/craigslist/qwen3.6-35b-a3b-surplus-temp1-seed42-step80_vs_gpt-5.4-openai/episodes.json"
+  }
+ ]
+}
