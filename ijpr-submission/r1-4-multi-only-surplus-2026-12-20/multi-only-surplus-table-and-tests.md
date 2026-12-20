@@ -11,7 +11,7 @@ We trained the missing control: the Surplus reward on CaSiNo and DnD only, seeds
 In short, four things (numbers are utility against GPT-5.4 unless noted):
 
 1. **Job Interview: the gain comes from the training mix, not the threshold.** Multi-only Surplus also beats joint Surplus on JI (.6905 vs .6490). Between the two multi-only agents there is no consistent winner on JI.
-2. **Price tasks: the threshold helps a little, even with no price training.** Multi-only Selective beats multi-only Surplus on AHP (+.0732) and CRA (+.0297), and on price tasks against all three opponents. These are descriptive gaps. Per-dataset tests of these gaps were chosen after the results were seen; they are in section 5 as an optional addition.
+2. **Price tasks: the threshold helps a little, even with no price training.** Multi-only Selective beats multi-only Surplus on AHP (+.0732) and CRA (+.0297), and on price tasks against all three opponents. These are descriptive gaps.
 3. **Price tasks: the big gains still need price data.** Price average: multi-only Surplus .0118, untrained .0574, multi-only Selective .0632, joint Surplus .3215, joint Selective .3967.
 4. **CaSiNo and DnD: Surplus is better.** Multi-only Surplus has the best CA (.6496) and DnD (.7510) scores in Table 6.
 
@@ -94,7 +94,6 @@ Evaluations (`logs/eval/`). In each run, results are in `<dataset>/<learner>_vs_
 
 Tests:
 - 288-test family: `files/multi-only-surplus-2026-12-15/stats-cross-route/full-panel-288/statistical_tests.json`. To regenerate, run `python main.py stats --family main-with-multi-only-surplus`.
-- Per-dataset tests (optional, section 5): `per_dataset_tests.json` in this folder.
 
 `logs/` and `files/` are ignored by git, so no commit backs them up. A copy of everything above, plus the saved evaluations of every condition these results are compared with, is in `r1-4-multi-only-surplus-raw-data.zip` in this folder: 175 MB zipped, 3.0 GB unzipped. Each file keeps its repo-relative path, so unzipping it at the repository root fills `logs/`. Then `uv run python <this folder>/reproduce.py --tests` recomputes every number in this file and marks each one OK or DIFF.
 
