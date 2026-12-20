@@ -34,3 +34,9 @@ review/
 
 # Local working documents
 /files/
+
+# Local clone of the Overleaf project (its own git repository)
+/overleaf/
+
+# Raw-data archives shipped beside reviewer results (too large for git)
+ijpr-submission/**/*-raw-data.zip
